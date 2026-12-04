@@ -1,7 +1,7 @@
 {
  "fetched": {
-  "github": "2026-12-03T23:33:25+00:00",
-  "site": "2026-12-03T23:33:27+00:00",
+  "github": "2026-12-04T23:32:14+00:00",
+  "site": "2026-12-04T23:32:17+00:00",
   "waka": "2026-11-09T10:47:37+00:00"
  },
  "github": {
@@ -1484,30 +1484,34 @@
    ],
    [
     "2026-12-04",
+    8
+   ],
+   [
+    "2026-12-05",
     0
    ]
   ],
   "recent": {
-   "commits": 607,
+   "commits": 577,
    "langs": [
     [
      "PHP",
-     329,
+     313,
      5
     ],
     [
      "HTML",
-     175,
+     174,
      2
     ],
     [
      "Swift",
-     56,
+     49,
      1
     ],
     [
      "TypeScript",
-     31,
+     25,
      3
     ],
     [
@@ -1531,18 +1535,14 @@
      1
     ]
    ],
-   "prs": 37,
+   "prs": 38,
    "repos": 16,
    "reviews": 0
   },
-  "total": 6812
+  "total": 6820
  },
  "site": {
   "daily": [
-   {
-    "date": "2025-12-04",
-    "value": 2.62
-   },
    {
     "date": "2025-12-05",
     "value": 2.88
@@ -2997,22 +2997,27 @@
    },
    {
     "date": "2026-12-03",
-    "value": 3.35
+    "value": 6.48
+   },
+   {
+    "date": "2026-12-04",
+    "value": 1.86
    }
   ],
   "stats": {
-   "run_last_date": "2026-12-03",
-   "run_last_distance": 1119,
-   "run_last_moving_time": 352,
-   "run_ytd_count": 350,
-   "run_ytd_distance": 4716678,
-   "run_ytd_moving_time": 1391484,
-   "total_clicks": 11009670,
-   "total_codetime": 1705.22,
-   "total_keys": 55535062,
-   "total_kms": 827.62,
-   "total_scrolls": 11535525,
-   "updated_at": "2026-12-03T23:30:01.534Z"
+   "run_last_avg_heartrate": 109.4,
+   "run_last_date": "2026-12-04",
+   "run_last_distance": 194.7,
+   "run_last_moving_time": 65,
+   "run_ytd_count": 351,
+   "run_ytd_distance": 4716872,
+   "run_ytd_moving_time": 1391549,
+   "total_clicks": 11012239,
+   "total_codetime": 1707.59,
+   "total_keys": 55561958,
+   "total_kms": 828.19,
+   "total_scrolls": 11543988,
+   "updated_at": "2026-12-04T23:30:00.625Z"
   }
  },
  "waka": {
