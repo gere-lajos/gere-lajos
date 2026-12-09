@@ -1,7 +1,7 @@
 {
  "fetched": {
-  "github": "2026-12-08T23:32:09+00:00",
-  "site": "2026-12-08T23:32:11+00:00",
+  "github": "2026-12-09T23:32:32+00:00",
+  "site": "2026-12-09T23:32:34+00:00",
   "waka": "2026-11-09T10:47:37+00:00"
  },
  "github": {
@@ -1476,31 +1476,25 @@
    ],
    [
     "2026-12-09",
+    6
+   ],
+   [
+    "2026-12-10",
     0
    ]
   ],
   "recent": {
-   "commits": 491,
+   "commits": 463,
    "langs": [
     [
      "PHP",
-     331,
+     330,
      5
     ],
     [
      "HTML",
-     127,
+     114,
      2
-    ],
-    [
-     "Swift",
-     12,
-     1
-    ],
-    [
-     "TypeScript",
-     7,
-     3
     ],
     [
      "Shell",
@@ -1513,23 +1507,29 @@
      2
     ],
     [
+     "TypeScript",
+     4,
+     2
+    ],
+    [
      "Handlebars",
+     1,
+     1
+    ],
+    [
+     "Swift",
      1,
      1
     ]
    ],
-   "prs": 45,
-   "repos": 15,
+   "prs": 46,
+   "repos": 14,
    "reviews": 0
   },
-  "total": 6860
+  "total": 6866
  },
  "site": {
   "daily": [
-   {
-    "date": "2025-12-09",
-    "value": 3.78
-   },
    {
     "date": "2025-12-10",
     "value": 2.63
@@ -2984,23 +2984,27 @@
    },
    {
     "date": "2026-12-08",
-    "value": 3.8
+    "value": 5.66
+   },
+   {
+    "date": "2026-12-09",
+    "value": 1.02
    }
   ],
   "stats": {
-   "run_last_avg_heartrate": 128.8,
-   "run_last_date": "2026-12-08",
-   "run_last_distance": 10689.2,
-   "run_last_moving_time": 3592,
-   "run_ytd_count": 355,
-   "run_ytd_distance": 4780608,
-   "run_ytd_moving_time": 1410287,
-   "total_clicks": 11019224,
-   "total_codetime": 1718.86,
-   "total_keys": 55618077,
-   "total_kms": 829.7,
-   "total_scrolls": 11575511,
-   "updated_at": "2026-12-08T23:30:00.910Z"
+   "run_last_avg_heartrate": 149.8,
+   "run_last_date": "2026-12-09",
+   "run_last_distance": 14995.2,
+   "run_last_moving_time": 4057,
+   "run_ytd_count": 356,
+   "run_ytd_distance": 4795604,
+   "run_ytd_moving_time": 1414344,
+   "total_clicks": 11022582,
+   "total_codetime": 1717.97,
+   "total_keys": 55635469,
+   "total_kms": 830.51,
+   "total_scrolls": 11589420,
+   "updated_at": "2026-12-09T23:30:00.834Z"
   }
  },
  "waka": {
