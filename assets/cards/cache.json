@@ -1,7 +1,7 @@
 {
  "fetched": {
-  "github": "2026-12-13T23:32:43+00:00",
-  "site": "2026-12-13T23:32:45+00:00",
+  "github": "2026-12-14T23:32:50+00:00",
+  "site": "2026-12-14T23:32:51+00:00",
   "waka": "2026-11-09T10:47:37+00:00"
  },
  "github": {
@@ -1468,11 +1468,15 @@
    ],
    [
     "2026-12-14",
+    55
+   ],
+   [
+    "2026-12-15",
     0
    ]
   ],
   "recent": {
-   "commits": 439,
+   "commits": 474,
    "langs": [
     [
      "PHP",
@@ -1481,26 +1485,21 @@
     ],
     [
      "HTML",
-     102,
-     1
+     112,
+     2
     ],
     [
      "TypeScript",
-     79,
+     101,
      3
     ],
     [
      "Shell",
-     7,
+     11,
      1
     ],
     [
      "Python",
-     1,
-     1
-    ],
-    [
-     "Handlebars",
      1,
      1
     ],
@@ -1510,18 +1509,14 @@
      1
     ]
    ],
-   "prs": 38,
+   "prs": 35,
    "repos": 13,
    "reviews": 0
   },
-  "total": 6959
+  "total": 7014
  },
  "site": {
   "daily": [
-   {
-    "date": "2025-12-14",
-    "value": 1.87
-   },
    {
     "date": "2025-12-15",
     "value": 2.94
@@ -2976,23 +2971,27 @@
    },
    {
     "date": "2026-12-13",
-    "value": 1.6
+    "value": 9.53
+   },
+   {
+    "date": "2026-12-14",
+    "value": 5.53
    }
   ],
   "stats": {
-   "run_last_avg_heartrate": 144,
-   "run_last_date": "2026-12-13",
-   "run_last_distance": 25532.5,
-   "run_last_moving_time": 7428,
-   "run_ytd_count": 359,
-   "run_ytd_distance": 4851239,
-   "run_ytd_moving_time": 1430222,
-   "total_clicks": 11033038,
-   "total_codetime": 1721.37,
-   "total_keys": 55693605,
-   "total_kms": 832.64,
-   "total_scrolls": 11643311,
-   "updated_at": "2026-12-13T23:30:01.507Z"
+   "run_last_avg_heartrate": 149.8,
+   "run_last_date": "2026-12-14",
+   "run_last_distance": 14991.3,
+   "run_last_moving_time": 4057,
+   "run_ytd_count": 360,
+   "run_ytd_distance": 4866230,
+   "run_ytd_moving_time": 1434279,
+   "total_clicks": 11037817,
+   "total_codetime": 1732.95,
+   "total_keys": 55732447,
+   "total_kms": 833.65,
+   "total_scrolls": 11668139,
+   "updated_at": "2026-12-14T23:30:01.725Z"
   }
  },
  "waka": {
