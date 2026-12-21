@@ -1,7 +1,7 @@
 {
  "fetched": {
-  "github": "2026-12-20T23:31:28+00:00",
-  "site": "2026-12-20T23:31:29+00:00",
+  "github": "2026-12-21T23:32:09+00:00",
+  "site": "2026-12-21T23:32:11+00:00",
   "waka": "2026-11-09T10:47:37+00:00"
  },
  "github": {
@@ -1468,30 +1468,39 @@
    ],
    [
     "2026-12-21",
+    25
+   ],
+   [
+    "2026-12-22",
     0
    ]
   ],
   "recent": {
-   "commits": 457,
+   "commits": 476,
    "langs": [
     [
      "PHP",
-     216,
-     5
+     223,
+     8
     ],
     [
      "HTML",
-     117,
-     2
+     121,
+     3
     ],
     [
      "TypeScript",
-     113,
-     4
+     114,
+     5
     ],
     [
      "Shell",
-     10,
+     16,
+     1
+    ],
+    [
+     "CSS",
+     1,
      1
     ],
     [
@@ -1500,18 +1509,14 @@
      1
     ]
    ],
-   "prs": 28,
-   "repos": 13,
+   "prs": 30,
+   "repos": 19,
    "reviews": 0
   },
-  "total": 7052
+  "total": 7077
  },
  "site": {
   "daily": [
-   {
-    "date": "2025-12-21",
-    "value": 2.9
-   },
    {
     "date": "2025-12-22",
     "value": 0.47
@@ -2966,23 +2971,27 @@
    },
    {
     "date": "2026-12-20",
-    "value": 0.53
+    "value": 1.1
+   },
+   {
+    "date": "2026-12-21",
+    "value": 5.1
    }
   ],
   "stats": {
-   "run_last_avg_heartrate": 142.1,
-   "run_last_date": "2026-12-20",
-   "run_last_distance": 25544.4,
-   "run_last_moving_time": 7321,
-   "run_ytd_count": 366,
-   "run_ytd_distance": 4963076,
-   "run_ytd_moving_time": 1462016,
-   "total_clicks": 11053156,
-   "total_codetime": 1744.22,
-   "total_keys": 55836230,
-   "total_kms": 837.13,
-   "total_scrolls": 11727768,
-   "updated_at": "2026-12-20T23:30:00.730Z"
+   "run_last_avg_heartrate": 148.2,
+   "run_last_date": "2026-12-21",
+   "run_last_distance": 14994.4,
+   "run_last_moving_time": 4118,
+   "run_ytd_count": 367,
+   "run_ytd_distance": 4978070,
+   "run_ytd_moving_time": 1466134,
+   "total_clicks": 11058311,
+   "total_codetime": 1747,
+   "total_keys": 55862748,
+   "total_kms": 838.14,
+   "total_scrolls": 11739251,
+   "updated_at": "2026-12-21T23:30:01.032Z"
   }
  },
  "waka": {
